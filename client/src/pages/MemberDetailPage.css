@@ -1,0 +1,153 @@
+.member-detail-page {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+}
+
+.detail-top-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-md);
+  flex-wrap: wrap;
+}
+
+.detail-actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  flex-wrap: wrap;
+}
+
+.inactive-warning-callout {
+  padding: var(--space-sm) var(--space-md);
+  background-color: var(--color-error-50);
+  border: 1px solid var(--color-error-500);
+  border-radius: 6px;
+  color: var(--color-error-700);
+  font-size: var(--text-sm);
+}
+
+.profile-hero-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: 8px;
+  padding: var(--space-xl);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-lg);
+  box-shadow: var(--shadow-sm);
+  flex-wrap: wrap;
+}
+
+.hero-member-info {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+}
+
+.hero-id-row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-xs);
+}
+
+.hero-membership-id {
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.hero-member-name {
+  font-size: var(--text-3xl);
+  font-weight: 700;
+  color: var(--text-primary);
+  margin: var(--space-2xs) 0;
+}
+
+.hero-contact-row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+  flex-wrap: wrap;
+}
+
+.hero-balance-block {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  background-color: var(--color-neutral-950);
+  color: var(--color-white);
+  padding: var(--space-md) var(--space-lg);
+  border-radius: 8px;
+  min-width: 200px;
+}
+
+.hero-balance-label {
+  font-size: var(--text-xs);
+  text-transform: uppercase;
+  color: var(--color-neutral-400);
+  letter-spacing: 0.05em;
+}
+
+.hero-balance-value {
+  font-size: var(--text-3xl);
+  font-weight: 700;
+  color: var(--color-white);
+}
+
+.pts-unit {
+  font-size: var(--text-sm);
+  font-weight: 400;
+  color: var(--color-neutral-400);
+}
+
+.profile-meta-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: var(--space-md);
+}
+
+.meta-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: 6px;
+  padding: var(--space-md);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2xs);
+}
+
+.meta-label {
+  font-size: var(--text-xs);
+  color: var(--text-secondary);
+  text-transform: uppercase;
+}
+
+.meta-value {
+  font-size: var(--text-lg);
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.transaction-ledger-section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+  margin-top: var(--space-md);
+}
+
+@media (max-width: 768px) {
+  .profile-hero-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .hero-balance-block {
+    width: 100%;
+    align-items: flex-start;
+    box-sizing: border-box;
+  }
+}

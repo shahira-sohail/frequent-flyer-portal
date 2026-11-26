@@ -1,0 +1,40 @@
+.offline-banner {
+  background-color: var(--color-error-50);
+  border-bottom: 1px solid var(--color-error-500);
+  color: var(--color-error-700);
+  padding: var(--space-sm) var(--space-md);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-md);
+  width: 100%;
+  box-sizing: border-box;
+  font-size: var(--text-sm);
+  font-weight: 500;
+  z-index: 999;
+}
+
+.offline-banner-content {
+  display: flex;
+  align-items: center;
+  gap: var(--space-xs);
+}
+
+.offline-icon {
+  flex-shrink: 0;
+  color: var(--color-error-600);
+}
+
+.offline-retry-btn {
+  font-size: var(--text-xs);
+  padding: var(--space-xs) var(--space-sm);
+  border-color: var(--color-error-600);
+  color: var(--color-error-700);
+  background-color: var(--color-white);
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.offline-retry-btn:hover {
+  background-color: var(--color-error-50);
+}

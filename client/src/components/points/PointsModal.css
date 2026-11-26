@@ -1,0 +1,61 @@
+.points-form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.balance-info-callout {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-sm) var(--space-md);
+  background-color: var(--bg-subtle);
+  border: 1px solid var(--border-subtle);
+  border-radius: 4px;
+}
+
+.balance-label {
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+}
+
+.balance-number {
+  font-size: var(--text-lg);
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.type-toggle-group {
+  display: flex;
+  gap: var(--space-xs);
+  border: 1px solid var(--border-subtle);
+  border-radius: 4px;
+  padding: 2px;
+  background-color: var(--bg-subtle);
+}
+
+.type-toggle-label {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2xs);
+  padding: var(--space-xs) var(--space-sm);
+  font-size: var(--text-sm);
+  font-weight: 500;
+  border-radius: 4px;
+  cursor: pointer;
+  color: var(--text-secondary);
+  transition: all 0.15s ease-in-out;
+}
+
+.type-toggle-label input {
+  margin: 0;
+  accent-color: var(--color-black);
+}
+
+.type-toggle-label.active {
+  background-color: var(--bg-surface);
+  color: var(--text-primary);
+  box-shadow: var(--shadow-sm);
+}
